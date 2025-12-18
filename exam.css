@@ -1,0 +1,34 @@
+.container{
+    display:flex;
+    background-color: orange;
+    border-radius: 5px;
+    box-shadow: 5px -5px black;
+    gap:200px;
+}
+h1{
+    text-align: center;
+    background-color: blue;
+    font-style: italic;
+}
+.image1,.image2,.image3,.image4,.image5{
+    align-items: center;
+    justify-content: center;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.footer{
+    background-color: darkblue;
+    text-align: center;
+    margin-top: 400px;
+    height:50px;
+    color:red;
+}
+.info{
+    text-align: center;
+    background-color: blue;
+}
+body{
+    background: linear-gradient(90deg,red,yellow);
+}
